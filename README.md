@@ -21,9 +21,8 @@
 <p align="left">
 I'm Brown Nyakako from Nairobi, Kenya.<br><br>
 - 🔭 I’m currently building scalable full-stack platforms at <strong>Agora</strong> and refining a property management MVP.<br>
-- 🧠 I’m learning <strong>Vue.js</strong> and <strong>C# ASP.NET</strong> to support mission-driven infrastructure projects.<br>
 - 🛠 I’ve worked on-site with field teams to gather user needs and validate real-world solutions.<br>
-- ⚡ In my free time I explore anime with deep life lessons, cook creative comfort meals, and dive into video essays that challenge conventional thinking.
+- ⚡ In my free time I explore shows with deep life lessons, cook creative comfort meals, and dive into video essays that challenge conventional thinking.
 </p>
 
 ###
